@@ -1,0 +1,528 @@
+/* ===========================
+RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:#f5f5f5;
+
+    color:#333;
+
+}
+
+/* ===========================
+NAVBAR
+=========================== */
+
+.navbar{
+
+    background:linear-gradient(90deg,#3E2723,#5D4037);
+
+}
+
+.navbar-brand{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:15px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#FFD54F !important;
+
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+
+    height:420px;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+
+    url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    font-weight:bold;
+
+}
+
+.hero p{
+
+    font-size:22px;
+
+    margin:20px 0;
+
+}
+
+.hero .btn{
+
+    padding:14px 30px;
+
+    border-radius:40px;
+
+}
+
+/* ===========================
+CARD
+=========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.card-header{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+FORM
+=========================== */
+
+label{
+
+    font-weight:bold;
+
+    margin-bottom:5px;
+
+}
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+    border:2px solid #ddd;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#6F4E37;
+
+    box-shadow:none;
+
+}
+
+/* ===========================
+BUTTON
+=========================== */
+
+.btn{
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+.btn-success{
+
+    background:#4CAF50;
+
+}
+
+.btn-warning{
+
+    color:white;
+
+}
+
+.btn-danger{
+
+    background:#e53935;
+
+}
+
+.btn-primary{
+
+    background:#2196F3;
+
+}
+/* ===========================
+TABLE
+=========================== */
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table thead{
+
+    font-size:16px;
+
+}
+
+.table tbody tr{
+
+    transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+    background:#fff8e1;
+
+}
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+
+/* ===========================
+PRODUCT IMAGE
+=========================== */
+
+.product-img{
+
+    width:80px;
+
+    height:80px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    border:2px solid #ddd;
+
+    transition:.3s;
+
+}
+
+.product-img:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+/* ===========================
+SEARCH
+=========================== */
+
+#search{
+
+    height:45px;
+
+    border-radius:10px;
+
+}
+
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+    background:#3E2723;
+
+    color:white;
+
+}
+
+footer h5{
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin-bottom:8px;
+
+}
+
+footer a{
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+footer a:hover{
+
+    color:#FFD54F;
+
+}
+
+
+/* ===========================
+ANIMATION
+=========================== */
+
+.fade-in{
+
+    animation:fade .5s ease-in-out;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===========================
+BUTTON EFFECT
+=========================== */
+
+.btn{
+
+    box-shadow:0 3px 8px rgba(0,0,0,.15);
+
+}
+
+.btn:hover{
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+
+/* ===========================
+CARD EFFECT
+=========================== */
+
+.card{
+
+    animation:fade .4s ease;
+
+}
+
+
+/* ===========================
+SCROLL BAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ddd;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6F4E37;
+
+    border-radius:30px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#3E2723;
+
+}
+
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .hero{
+
+        height:320px;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero p{
+
+        font-size:18px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+
+        height:280px;
+
+        padding:20px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .navbar-brand{
+
+        font-size:22px;
+
+    }
+
+    .card-header{
+
+        font-size:18px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        margin-top:10px;
+
+    }
+
+    .product-img{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    table{
+
+        font-size:14px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero h1{
+
+        font-size:28px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    footer{
+
+        text-align:center;
+
+    }
+
+}

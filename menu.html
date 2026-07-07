@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee House Manager</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+        HEADER
+=========================== -->
+
+<header class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold"
+           href="#">
+
+            <i class="bi bi-cup-hot-fill"></i>
+
+            Coffee House Manager
+
+        </a>
+
+        <button class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse"
+             id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+
+                    <a class="nav-link active"
+                       href="#home">
+
+                        Trang chủ
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link"
+                       href="#manager">
+
+                        Quản lý
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link"
+                       href="#table">
+
+                        Danh sách
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ===========================
+        BANNER
+=========================== -->
+
+<section id="home"
+         class="hero">
+
+    <div class="container">
+
+        <h1>
+
+            Coffee House
+
+        </h1>
+
+        <p>
+
+            Hệ thống quản lý thực đơn
+            và đặt bàn trực tuyến
+
+        </p>
+
+        <a href="#manager"
+           class="btn btn-warning btn-lg">
+
+            Bắt đầu quản lý
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+        FORM
+=========================== -->
+
+<section id="manager"
+         class="container mt-5">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-primary text-white">
+
+            <h4>
+
+                <i class="bi bi-pencil-square"></i>
+
+                Quản lý sản phẩm
+
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label>
+
+                        Tên sản phẩm
+
+                    </label>
+
+                    <input type="text"
+                           id="name"
+                           class="form-control"
+                           placeholder="Nhập tên sản phẩm">
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label>
+
+                        Giá
+
+                    </label>
+
+                    <input type="number"
+                           id="price"
+                           class="form-control"
+                           placeholder="Nhập giá">
+
+                </div>
+                <div class="col-md-6 mb-3">
+
+                    <label>
+
+                        Danh mục
+
+                    </label>
+
+                    <select id="category"
+                            class="form-select">
+
+                        <option value="">
+
+                            -- Chọn danh mục --
+
+                        </option>
+
+                        <option value="Cà phê">
+
+                            Cà phê
+
+                        </option>
+
+                        <option value="Trà">
+
+                            Trà
+
+                        </option>
+
+                        <option value="Sinh tố">
+
+                            Sinh tố
+
+                        </option>
+
+                        <option value="Bánh ngọt">
+
+                            Bánh ngọt
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label>
+
+                        Link hình ảnh
+
+                    </label>
+
+                    <input type="text"
+                           id="image"
+                           class="form-control"
+                           placeholder="https://...">
+
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <div class="col-md-12 text-center">
+
+                    <button
+                        id="addBtn"
+                        class="btn btn-success">
+
+                        <i class="bi bi-plus-circle"></i>
+
+                        Thêm sản phẩm
+
+                    </button>
+
+                    <button
+                        id="updateBtn"
+                        class="btn btn-warning">
+
+                        <i class="bi bi-pencil-square"></i>
+
+                        Cập nhật
+
+                    </button>
+
+                    <button
+                        id="resetBtn"
+                        class="btn btn-secondary">
+
+                        <i class="bi bi-arrow-clockwise"></i>
+
+                        Làm mới
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+        SEARCH
+=========================== -->
+
+<section class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-info text-white">
+
+            <h5>
+
+                <i class="bi bi-search"></i>
+
+                Tìm kiếm sản phẩm
+
+            </h5>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-10">
+
+                    <input type="text"
+                           id="search"
+                           class="form-control"
+                           placeholder="Nhập tên sản phẩm...">
+
+                </div>
+
+                <div class="col-md-2">
+
+                    <button
+                        id="searchBtn"
+                        class="btn btn-primary w-100">
+
+                        Tìm
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+        DANH SÁCH SẢN PHẨM
+=========================== -->
+
+<section id="table"
+         class="container mt-4">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-success text-white">
+
+            <h4>
+
+                <i class="bi bi-table"></i>
+
+                Danh sách sản phẩm
+
+            </h4>
+
+        </div>
+
+        <div class="card-body table-responsive">
+
+            <table
+                class="table table-bordered table-hover align-middle text-center">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Hình</th>
+
+                        <th>Tên sản phẩm</th>
+
+                        <th>Giá</th>
+
+                        <th>Danh mục</th>
+
+                        <th>Thao tác</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="productTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+        FOOTER
+=========================== -->
+
+<footer class="bg-dark text-white mt-5">
+
+    <div class="container py-4">
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <h5>
+
+                    <i class="bi bi-cup-hot-fill"></i>
+
+                    Coffee House
+
+                </h5>
+
+                <p>
+
+                    Hệ thống quản lý thực đơn và
+                    đặt bàn trực tuyến.
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5>
+
+                    Liên hệ
+
+                </h5>
+
+                <p>
+
+                    <i class="bi bi-geo-alt-fill"></i>
+
+                    Hà Nội, Việt Nam
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-telephone-fill"></i>
+
+                    0123 456 789
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-envelope-fill"></i>
+
+                    coffeehouse@gmail.com
+
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5>
+
+                    Theo dõi
+
+                </h5>
+
+                <a href="#"
+                   class="text-white me-3">
+
+                    <i class="bi bi-facebook fs-3"></i>
+
+                </a>
+
+                <a href="#"
+                   class="text-white me-3">
+
+                    <i class="bi bi-instagram fs-3"></i>
+
+                </a>
+
+                <a href="#"
+                   class="text-white">
+
+                    <i class="bi bi-youtube fs-3"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr class="bg-light">
+
+        <div class="text-center">
+
+            © 2026 Coffee House Manager
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ===========================
+        BOOTSTRAP JS
+=========================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ===========================
+        SCRIPT JS
+=========================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
